@@ -1,4 +1,4 @@
-## cli recipes with jq
+## cli recipes
 
 #### extract fields
 
@@ -16,4 +16,10 @@ craigslist search newyork aap | jq -r '[.id, .title, .url] | @csv'
 
 ```bash
 craigslist list areas | jq -c 'select(.region == "NJ") | [.hostname, .description]'
+```
+
+#### free stuff in dc
+
+```bash
+craigslist search washingtondc zip --postal 20071 --search_distance 2 | jq -c '[.id, .title, .url]'
 ```
