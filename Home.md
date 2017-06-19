@@ -1,5 +1,3 @@
-# craigslist wiki
-
 ## cli recipes with jq
 
 #### extract fields
