@@ -1,5 +1,7 @@
 ## cli recipes
 
+first install `jq`. on osx: `brew install jq` 
+
 #### extract fields
 
 ```bash
